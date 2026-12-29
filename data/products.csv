@@ -1,0 +1,41 @@
+sku,name,category,supplier_id,unit_cost,unit_price,on_hand,on_order,moq,lead_time_days
+SKU001,Atta 5kg,Staples,S01,98.9,120,363,0,48,7
+SKU002,Basmati Rice 5kg,Staples,S01,195.68,244,11,58,48,7
+SKU003,Toor Dal 1kg,Staples,S05,272.32,332,200,244,12,9
+SKU004,Sugar 1kg,Staples,S01,244.05,329,104,0,48,7
+SKU005,Salt 1kg,Staples,S05,250.84,318,178,0,48,9
+SKU006,Sunflower Oil 1L,Staples,S02,242.44,298,9,0,100,10
+SKU007,Mustard Oil 1L,Staples,S01,79.12,107,24,0,24,7
+SKU008,Poha 500g,Staples,S03,197.46,269,67,41,24,12
+SKU009,Tea 500g,Beverages,S05,132.69,177,18,0,24,9
+SKU010,Coffee 200g,Beverages,S06,108.08,149,44,0,100,15
+SKU011,Mango Drink 1L,Beverages,S02,53.53,65,362,0,12,10
+SKU012,Lemon Squash 750ml,Beverages,S05,92.04,115,70,0,48,9
+SKU013,Soda 750ml,Beverages,S02,149.81,204,296,0,24,10
+SKU014,Glucose Powder 500g,Beverages,S01,125.99,165,53,150,12,7
+SKU015,Buttermilk 200ml,Beverages,S01,59.11,72,809,0,48,7
+SKU016,Coconut Water 200ml,Beverages,S02,108.31,138,1123,0,24,10
+SKU017,Glucose Biscuits,Snacks,S01,81.24,107,180,0,48,7
+SKU018,Cream Biscuits,Snacks,S02,56.03,67,1213,228,12,10
+SKU019,Namkeen 400g,Snacks,S06,28.91,38,77,0,100,15
+SKU020,Potato Chips,Snacks,S06,99.63,127,286,0,24,15
+SKU021,Instant Noodles,Snacks,S01,39.18,53,519,136,48,7
+SKU022,Chocolate Bar,Snacks,S05,46.66,64,16,0,12,9
+SKU023,Soan Papdi 500g,Snacks,S02,88.09,103,1029,0,100,10
+SKU024,Dry Fruit Box,Snacks,S06,85.16,97,1380,0,24,15
+SKU025,Bath Soap,Personal Care,S05,131.25,169,284,0,12,9
+SKU026,Shampoo 180ml,Personal Care,S03,113.29,152,153,0,100,12
+SKU027,Toothpaste 200g,Personal Care,S05,65.97,85,519,157,100,9
+SKU028,Hair Oil 200ml,Personal Care,S01,171.38,195,627,64,100,7
+SKU029,Face Wash,Personal Care,S06,177.39,213,43,0,24,15
+SKU030,Talc 300g,Personal Care,S04,192.39,228,273,0,100,18
+SKU031,Body Lotion,Personal Care,S04,86.69,102,132,54,12,18
+SKU032,Shaving Cream,Personal Care,S01,93.25,108,2441,356,24,7
+SKU033,Detergent 1kg,Home Care,S05,52.03,62,1178,0,48,9
+SKU034,Dishwash Bar,Home Care,S01,109.39,148,87,0,48,7
+SKU035,Floor Cleaner 1L,Home Care,S05,129.5,173,408,0,100,9
+SKU036,Toilet Cleaner,Home Care,S02,113.91,141,93,0,100,10
+SKU037,Mosquito Coil,Home Care,S04,100.1,115,75,74,24,18
+SKU038,Agarbatti Pack,Home Care,S06,143.98,177,30,39,24,15
+SKU039,Matchbox Bundle,Home Care,S05,105.2,129,1159,0,100,9
+SKU040,LED Bulb 9W,Home Care,S03,82.55,97,89,0,12,12

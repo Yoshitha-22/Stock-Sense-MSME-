@@ -1,0 +1,21 @@
+:root{--navy:#1f3a5f;--bg:#f4f6f9;--card:#fff;--ink:#1c2430;--mute:#5d6b7c;--line:#dde3ea;--blue:#2a78d6;--orange:#d9661f}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:20px}header p{margin:0;opacity:.8}h2{font-size:16px;margin:0 0 10px}
+#badge{background:#fff2;padding:4px 10px;border-radius:20px;font-size:12px}
+nav{display:flex;gap:4px;padding:8px 16px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}
+button,.btn{font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+nav button.on,button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{max-width:1150px;margin:auto;padding:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}.kpis .card{margin:0}
+.kpis b{display:block;font-size:22px}.kpis span,.note{color:var(--mute);font-size:12px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{cursor:pointer;color:var(--mute);font-size:12px}th:first-child,td:first-child,td.t,th.t{text-align:left}
+tbody tr:hover{background:#eef3f9}
+.tag{padding:2px 8px;border-radius:10px;font-size:12px;background:#e3f1e6}
+.Stockout,.Review{background:#f8c9c4}.Reorder,.Monitor{background:#fce3b0}.Excess{background:#cfe0f5}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;max-width:100%}
+svg{width:100%;height:auto;display:block}.err{color:#a3261b;font-weight:600}
+@media print{nav,.row,button{display:none}}
